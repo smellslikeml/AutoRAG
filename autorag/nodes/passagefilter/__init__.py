@@ -1,3 +1,4 @@
+from .abstention import AbstentionFilter
 from .pass_passage_filter import PassPassageFilter
 from .percentile_cutoff import PercentileCutoff
 from .recency import RecencyFilter
